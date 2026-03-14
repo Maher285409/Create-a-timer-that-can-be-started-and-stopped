@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 50px 70px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.timer {
+  font-size: 70px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.buttons button {
+  padding: 12px 22px;
+  margin: 6px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.buttons button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.start {
+  background: #22c55e;
+  color: white;
+}
+
+.stop {
+  background: #ef4444;
+  color: white;
+}
+
+.reset {
+  background: #3b82f6;
+  color: white;
+}
